@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="phone.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <div class="main-content">
+        <div class="main-content-pre">
+            <h1>Create your posts here</h1>
+            <h3>Share your memories or just write a note or short story about your experiences </h3>
+            <h3>Write the title of your post, Put a picture of it, then write your experience about it and then Post it!!</h3>
+            <button type="submit" id="create-btn">Create a post</button>
+        </div>
+        <div class="main-content-post hidden">
+            <h1>Create your post!</h1>
+          <form action="/post" class="form-container" method="post" enctype="multipart/form-data">
+            <label for="" class="labels">Title</label>
+            <input type="text" placeholder="Title" class="post-title inputs" name="post-title"/>
+            <label for="" class="labels">Image</label>
+            <input type="file" name="post-image" id="post-img" class="hidden" accept="image/JPG"/>
+            <div class="img-box">
+                <label for="post-img" class="label-img">
+                    <img src="img/image.png" alt="" srcset="" id="pre-preview-img">
+                    <img src="" alt="" srcset="" id="post-preview-img" class="hidden">
+                </label>
+            </div>
+            <label for="" class="labels">Comment</label>
+            <textarea name="post-comment" id="post-cmt" class="inputs" placeholder="Type your comment" rows="10" cols="50" maxlength="250"></textarea>
+            <button class="create">Create</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="sidebar"><%- include('partials/sidebar.ejs') %></div>
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>

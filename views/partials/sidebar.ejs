@@ -1,0 +1,12 @@
+<div class="sidebar-content">
+  <h1 class="sidebar-panel-heading">Your Posts</h1>
+  <ul>
+    <% posts.forEach(function(post, i) { %>
+      <li class="cards">
+        <h3 class="cards-title"><%= post.title %></h3>
+        <img src="<%= post.image %>" alt="Post Image" class="sidebar-img cards-img" />
+        <p class="cards-comment"><%= post.comment %></p>
+      </li>
+    <% }) %>
+  </ul>
+</div>
